@@ -34,6 +34,10 @@ test pattern; see the [evidence notes](docs/evidence/react/README.md).
 - `packages/auction-contract`: transport-neutral state, role, media, and visual
   invariants used by every implementation.
 
+**Add more when you need it:** [sign language](https://mediasfu.com/sign-language) (a 3D avatar signs what people say), [live translation](https://mediasfu.com/live-translation-api) in 50+ languages, [AI agents by web and phone](https://mediasfu.com/ai-agents) and [widgets](https://mediasfu.com/widgets/) for your website.
+
+**Already meeting in Zoom, Teams or Google Meet?** [Meeting Assist](https://mediasfu.com/meeting-assist) adds live translation, captions and AI notes to the call you are in, with the Chrome extension or the MediaSFU app on Windows, Mac, Linux, iPhone and Android. Nobody else in the call installs anything. It's a separate MediaSFU product.
+
 ## Run the canonical React app
 
 Requirements: Node.js 22 or later and MediaSFU API credentials.
